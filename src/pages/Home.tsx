@@ -59,24 +59,24 @@ const Home = () => {
                     </div>
                     <div className="gallery-grid">
                         <div className="gallery-item hover-lift">
+                            <img src="/assets/dish_egusi.png" alt="Premium Egusi Soup & Pounded Yam" />
+                            <div className="gallery-caption">
+                                <h4>Premium Egusi Soup & Pounded Yam</h4>
+                                <p>Lagos, Nigeria</p>
+                            </div>
+                        </div>
+                        <div className="gallery-item hover-lift">
+                            <img src="/assets/dish_efo.png" alt="Efo Riro & Grilled Fish" />
+                            <div className="gallery-caption">
+                                <h4>Efo Riro & Grilled Fish</h4>
+                                <p>Lagos, Nigeria</p>
+                            </div>
+                        </div>
+                        <div className="gallery-item hover-lift">
                             <img src="/assets/dish_ntaba.png" alt="Signature Grilled Ntaba" />
                             <div className="gallery-caption">
                                 <h4>Signature Grilled Ntaba</h4>
                                 <p>Douala, Cameroon</p>
-                            </div>
-                        </div>
-                        <div className="gallery-item hover-lift">
-                            <img src="/assets/dish_ndole.png" alt="Traditional Ndole" />
-                            <div className="gallery-caption">
-                                <h4>Traditional Ndole</h4>
-                                <p>Kingston, Jamaica</p>
-                            </div>
-                        </div>
-                        <div className="gallery-item hover-lift">
-                            <img src="/assets/dish_jerk.png" alt="Jerk Pork Belly" />
-                            <div className="gallery-caption">
-                                <h4>Jerk Pork Belly</h4>
-                                <p>La Savana Pâtisserie</p>
                             </div>
                         </div>
                     </div>
