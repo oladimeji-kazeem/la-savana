@@ -37,7 +37,7 @@ const Footer = () => {
                         <h4 className="footer-heading">Hours</h4>
                         <div className="footer-item">
                             <Clock size={16} />
-                            <p>Tue - Thu: 5pm - 10pm<br />Fri - Sat: 5pm - 11pm<br />Sun: 1pm - 9pm<br />Mon: Closed</p>
+                            <p>Mon - Thur: 9am - 10pm<br />Fri - Sat: 9am - 11pm<br />Sun: 2pm - 10pm</p>
                         </div>
                     </div>
 

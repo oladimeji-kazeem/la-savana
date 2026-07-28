@@ -25,7 +25,7 @@ const Home = () => {
                 <div className="container story-grid">
                     <div className="story-text">
                         <span className="text-small">The Fusion Story</span>
-                        <h2 className="heading-2">Two continents,<br />one plate.</h2>
+                        <h2 className="heading-2">Three continents,<br />one plate.</h2>
                         <p className="text-body">
                             La Savana was born from a heritage that stretches from the smoky kitchens of Douala to the sun-bright shores of Kingston. Ntaba, Ndole, jerk and plantain — dishes cooked with generational secrets, plated with modern precision.
                         </p>
@@ -57,27 +57,42 @@ const Home = () => {
                         <span className="text-small">The Gallery</span>
                         <h2 className="heading-2">Plated like art.</h2>
                     </div>
-                    <div className="gallery-grid">
-                        <div className="gallery-item hover-lift">
-                            <img src="/assets/dish_egusi.png" alt="Premium Egusi Soup & Pounded Yam" />
-                            <div className="gallery-caption">
-                                <h4>Premium Egusi Soup & Pounded Yam</h4>
-                                <p>Lagos, Nigeria</p>
-                            </div>
-                        </div>
-                        <div className="gallery-item hover-lift">
-                            <img src="/assets/dish_efo.png" alt="Efo Riro & Grilled Fish" />
-                            <div className="gallery-caption">
-                                <h4>Efo Riro & Grilled Fish</h4>
-                                <p>Lagos, Nigeria</p>
-                            </div>
-                        </div>
-                        <div className="gallery-item hover-lift">
-                            <img src="/assets/dish_ntaba.png" alt="Signature Grilled Ntaba" />
-                            <div className="gallery-caption">
-                                <h4>Signature Grilled Ntaba</h4>
-                                <p>Douala, Cameroon</p>
-                            </div>
+                    <div className="gallery-marquee-container">
+                        <div className="gallery-grid">
+                            {[
+                                { src: "/assets/dish_egusi.png", alt: "Premium Egusi Soup & Pounded Yam", title: "Premium Egusi Soup & Pounded Yam", location: "Coventry, UK" },
+                                { src: "/assets/dish_grilled_fish_jollof.png", alt: "Grilled Fish & Jollof Rice", title: "Grilled Fish & Jollof Rice", location: "Coventry, UK" },
+                                { src: "/assets/dish_ntaba.jpg", alt: "Signature Grilled Ntaba", title: "Signature Grilled Ntaba", location: "Coventry, UK" },
+                                { src: "/assets/dish_grilled_fish.png", alt: "Cameroonian Grilled Fish (Poisson Braisé)", title: "Cameroonian Grilled Fish", location: "Coventry, UK" },
+                                { src: "/assets/dish_poulet_dg.png", alt: "Poulet DG", title: "Poulet DG", location: "Coventry, UK" },
+                                { src: "/assets/dish_cameroonian_braise.png", alt: "Cameroonian Braise", title: "Cameroonian Braise", location: "Coventry, UK" },
+                                { src: "/assets/dish_ndole.jpg", alt: "Cameroonian Ndolè & Miondo", title: "Cameroonian Ndolè & Miondo", location: "Coventry, UK" }
+                            ].map((item, index) => (
+                                <div className="gallery-item hover-lift" key={index}>
+                                    <img src={item.src} alt={item.alt} />
+                                    <div className="gallery-caption">
+                                        <h4>{item.title}</h4>
+                                        <p>{item.location}</p>
+                                    </div>
+                                </div>
+                            ))}
+                            {[
+                                { src: "/assets/dish_egusi.png", alt: "Premium Egusi Soup & Pounded Yam", title: "Premium Egusi Soup & Pounded Yam", location: "Coventry, UK" },
+                                { src: "/assets/dish_grilled_fish_jollof.png", alt: "Grilled Fish & Jollof Rice", title: "Grilled Fish & Jollof Rice", location: "Coventry, UK" },
+                                { src: "/assets/dish_ntaba.jpg", alt: "Signature Grilled Ntaba", title: "Signature Grilled Ntaba", location: "Coventry, UK" },
+                                { src: "/assets/dish_grilled_fish.png", alt: "Cameroonian Grilled Fish (Poisson Braisé)", title: "Cameroonian Grilled Fish", location: "Coventry, UK" },
+                                { src: "/assets/dish_poulet_dg.png", alt: "Poulet DG", title: "Poulet DG", location: "Coventry, UK" },
+                                { src: "/assets/dish_cameroonian_braise.png", alt: "Cameroonian Braise", title: "Cameroonian Braise", location: "Coventry, UK" },
+                                { src: "/assets/dish_ndole.jpg", alt: "Cameroonian Ndolè & Miondo", title: "Cameroonian Ndolè & Miondo", location: "Coventry, UK" }
+                            ].map((item, index) => (
+                                <div className="gallery-item hover-lift" key={`dup-${index}`} aria-hidden="true">
+                                    <img src={item.src} alt={item.alt} />
+                                    <div className="gallery-caption">
+                                        <h4>{item.title}</h4>
+                                        <p>{item.location}</p>
+                                    </div>
+                                </div>
+                            ))}
                         </div>
                     </div>
                 </div>
