@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { menuItems } from '../data/menu';
 import './Menu.css';
 
@@ -10,7 +10,7 @@ const Menu = () => {
             <div className="menu-header">
                 <div className="container text-center">
                     <span className="text-small">Culinary Journey</span>
-                    <h1 className="heading-1">The 50-Plate Fusion Collection</h1>
+                    <h1 className="heading-1">The 50-plate fusion collection</h1>
                     <p className="text-body mx-auto mt-sm">A highly comprehensive dining experience spanning deeply across the high-end culinary heritage of Nigeria, Ghana, Cameroon, Congo, and Jamaica.</p>
                 </div>
             </div>

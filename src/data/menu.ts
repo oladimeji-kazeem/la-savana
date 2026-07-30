@@ -26,7 +26,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A luxurious take on the beloved West African restorative broth. We poach whole Scottish lobster tails in a vibrantly spicy, deeply complex liquor made from authentic grains of selim, uda pods, and calabash nutmeg. It is light, violently flavorful, and incredibly warming.",
         price: 45,
         country: "Nigeria",
-        image: "https://images.unsplash.com/photo-1548943487-a2e4142f5bf3?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_lobster_soup.png"
     },
     {
         id: "nig-03",
@@ -35,7 +35,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Capturing the intense smokiness of traditional firewood 'party' Jollof, these crisp risotto-style bites are stuffed with a core of spiced plantain puree, breaded, and fried until golden. Delivered on a pool of heavily reduced, sweet-and-spicy red bell pepper coulis.",
         price: 18,
         country: "Nigeria",
-        image: "https://images.unsplash.com/photo-1626200419189-39c89bdf1146?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_jollof_rice.png"
     },
     {
         id: "nig-04",
@@ -44,7 +44,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A stunning fish dish that marries the delicate, flaky texture of fresh Halibut with the earthy, umami-dense complexity of traditional Efo Riro. The spinach is slowly cooked down with assorted capsicums and fermented locust beans (Iru) to create a phenomenal depth of flavor.",
         price: 35,
         country: "Nigeria",
-        image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_efo.png"
     },
     {
         id: "nig-05",
@@ -53,7 +53,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "An upscale rendition of the classic Yoruba party meat. Frenched goat cutlets are slowly roasted until tender, then aggressively sautéed in a sticky, blisteringly hot reduction of habanero, sweet onions, and bell peppers. Strictly for those who appreciate intense spice.",
         price: 32,
         country: "Nigeria",
-        image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_asun_goat.png"
     },
     {
         id: "nig-06",
@@ -62,7 +62,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "The absolute pinnacle of Nigerian culinary tradition, presented with fine-dining finesse. The Egusi (melon seed) stew is laced with crab meat, prawns, and dried fish, thickened to a gorgeous texture, and served alongside flawlessly smooth, cloud-like pounded yam spheres.",
         price: 30,
         country: "Nigeria",
-        image: "https://images.unsplash.com/photo-1605522507856-749e7b2f9f83?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_egusi.png"
     },
     {
         id: "nig-07",
@@ -71,7 +71,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Known natively as Designer Stew, this rich, deeply savory, dark-green sauce is created by bleaching palm oil and frying a highly spiced mix of green peppers, assorted meats, and boiled eggs. Served over distinctively nutty, unpolished Ofada rice.",
         price: 28,
         country: "Nigeria",
-        image: "https://images.unsplash.com/photo-1540507204918-090c8a6c8e31?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_ayamase.png"
     },
     {
         id: "nig-08",
@@ -80,7 +80,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "An Igbo cultural staple reimagined. Tenderized cow foot is tossed in a rich, alkaline palm oil emulsion thickened with potash, flavored heavily with Utazi leaves and spicy pepper, presented strikingly within roasted bone marrow canoes.",
         price: 24,
         country: "Nigeria",
-        image: "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_nkwobi_marrow.png"
     },
     {
         id: "nig-09",
@@ -89,7 +89,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Nigeria’s favorite street-side sweet. The batter is fermented to achieve a distinctively soft, brioche-like interior, fried to a golden crisp, and served with an exceptionally unique dipping syrup crafted by reducing fresh palm wine and cane sugar.",
         price: 12,
         country: "Nigeria",
-        image: "https://images.unsplash.com/photo-1602030638412-bb8d20c51344?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_puff_puff.png"
     },
     {
         id: "nig-10",
@@ -109,7 +109,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A love letter to the bustling streets of Accra. This distinctly crimson rice and beans dish derives its color from indigenous sorghum leaves. Plated ornately with slow-cooked Wagyu beef skin (Wele), a perfectly boiled egg, rich tomato stew, and an intensely umami, dark-roasted Shito pepper sauce.",
         price: 28,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_waakye.png"
     },
     {
         id: "gha-02",
@@ -118,7 +118,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A brilliantly colorful Ghanaian classic. The black-eyed peas are simmered gently in ethically sourced, flavorful red palm oil with onions and tomatoes. We pair it with Kelewele (peppery, ginger-spiced fried plantains) and elevate the dish with massive, butter-basted sea scallops.",
         price: 34,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_red_red.png"
     },
     {
         id: "gha-03",
@@ -127,7 +127,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Nkatenkwan (Groundnut Soup) represents the soul of Ghanaian comfort food. Our rendition uses freshly roasted, crushed peanuts simmered into an incredibly rich and savory broth. We submerge tender smoked guinea fowl within it and serve accompanied by flawless Omo Tuo (rice balls) for dipping.",
         price: 26,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1548943487-a2e4142f5bf3?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_groundnut_soup.png"
     },
     {
         id: "gha-04",
@@ -136,7 +136,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A coastal masterpiece. The Banku offers a delightful, slightly sour tang that cuts through the heat of the freshly made green chili and tomato sambal. The centerpiece is a whole, expertly grilled Tilapia fish, scored, marinated in ginger and garlic, and blistered to perfection.",
         price: 32,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1534080564583-6be75777b70a?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_tilapia_banku.png"
     },
     {
         id: "gha-05",
@@ -145,7 +145,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A ceremonial staple requiring great skill. The soup is broth-like but deceptively fiery, building a heat that lingers pleasantly on the palate. Succulent cuts of slow-cooked goat meat fall entirely off the bone. Paired with freshly pounded, impeccably smooth Fufu.",
         price: 30,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1605522507856-749e7b2f9f83?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_fufu_light_soup.png"
     },
     {
         id: "gha-06",
@@ -154,7 +154,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A beloved Ghanaian evening snack brought squarely into the dining room. Ripe plantains are cubed, marinated entirely in freshly ground ginger, cloves, and chili, then fried until they develop a deeply caramelized, chewy exterior. Tossed with lightly salted roasted peanuts.",
         price: 14,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1626200419189-39c89bdf1146?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_kelewele_peanuts.png"
     },
     {
         id: "gha-07",
@@ -163,7 +163,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A testament to the diverse fermentation practices across West Africa. The sour, dense Ga Kenkey is the perfect vessel for taking directly to the deep-fried, crisp Red Snapper and our house-made artisanal Shito—a spectacularly dark, fish-infused chili sauce.",
         price: 25,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_grilled_fish.png"
     },
     {
         id: "gha-08",
@@ -172,7 +172,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Also known affectionately as 'Palava Sauce', this highly nutritious, emerald-green stew relies on the unique flavor of tender cocoyam (taro) leaves. We fold in roasted melon seeds and premium flakes of Scottish smoked salmon, pairing it with precisely boiled, floury white yam.",
         price: 24,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1540507204918-090c8a6c8e31?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "gha-09",
@@ -181,7 +181,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Ghana's magnificent iteration of the West African kebab. The lamb is marinated for 24 hours, guaranteeing exceptional tenderness, then rolled tightly in our proprietary blend of roasted peanut flour and warm spices. Smoked gently over coal and served on miniature charcoal grills.",
         price: 22,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "gha-10",
@@ -190,7 +190,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Taking inspiration from the vibrant morning markets. The Bofrot (puff-puff) is crisp on the outside and airy within. We pair it natively with a stunningly presented shot of chilled Sobolo—a ginger and spiced hibiscus infusion.",
         price: 15,
         country: "Ghana",
-        image: "https://images.unsplash.com/photo-1602030638412-bb8d20c51344?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?q=80&w=800&auto=format&fit=crop"
     },
 
     // CAMEROON
@@ -219,7 +219,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Historically designed to be served only to the 'General Manager', indicating its premium status. We utilize organic, free-range chicken, pan-fried and braised heavily in a tangy, richly spiced tomato, ginger sauce alongside perfectly fried chunks of ripe sweet plantain.",
         price: 29,
         country: "Cameroon",
-        image: "https://images.unsplash.com/photo-1548943487-a2e4142f5bf3?q=80&w=800&auto=format&fit=crop"
+        image: "/assets/dish_poulet_dg.png"
     },
     {
         id: "cam-04",
@@ -237,7 +237,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A beautiful, delicate appetizer. Freshly harvested corn is pureed with tender spinach leaves and a hint of warm red palm oil, carefully wrapped entirely in fresh, fire-softened green plantain leaves, and steamed. It emerges as a brilliantly sweet, fragrant corn cake.",
         price: 16,
         country: "Cameroon",
-        image: "https://images.unsplash.com/photo-1626200419189-39c89bdf1146?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1568106690101-fd6822e876f6?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "cam-06",
@@ -246,7 +246,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Visually shocking but gastronomically brilliant. This legendary dish derives its profound, dark velvet color from burnt Mbongo spices. It possesses an intensely earthy, herbal, and warming flavor profile, beautifully complementing the tender, fatty cuts of fresh river catfish within.",
         price: 32,
         country: "Cameroon",
-        image: "https://images.unsplash.com/photo-1540507204918-090c8a6c8e31?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "cam-07",
@@ -255,7 +255,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A ceremonial pinnacle of the Northwest Region. Traditional Achu is characterized fiercely by its vibrant yellow color—derived explicitly from the intricate mixture of red palm oil, limestone (kanwa), and distinctive native spices. We serve it alongside phenomenally smooth pounded taro.",
         price: 30,
         country: "Cameroon",
-        image: "https://images.unsplash.com/photo-1605522507856-749e7b2f9f83?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "cam-08",
@@ -264,7 +264,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A minimalist approach focusing cleanly on the extreme quality of the meat. Grass-fed beef is sliced thinly, tossed in a straightforward seasoning of crushed bouillon, intense white penja pepper, and grilled rapidly over high flames.",
         price: 20,
         country: "Cameroon",
-        image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "cam-09",
@@ -282,7 +282,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "The definitive Cameroonian breakfast transitioned perfectly to an elegant appetizer. Hand-whipped yeast dough is fried to a puffy, delicate lightness and paired masterfully with heavily seasoned, slow-cooked savory black-eyed peas.",
         price: 18,
         country: "Cameroon",
-        image: "https://images.unsplash.com/photo-1602030638412-bb8d20c51344?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?q=80&w=800&auto=format&fit=crop"
     },
 
     // CONGO
@@ -293,7 +293,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A masterclass in gentle, aromatic cooking. Fresh tilapia is heavily massaged with a paste of lemongrass, fresh garlic, and young ginger, entirely enclosed securely within fire-wilted banana leaves, and steamed. The fish absorbs the botanical aroma of the leaf, flaking apart beautifully at the touch of a fork.",
         price: 34,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1534080564583-6be75777b70a?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1582236319803-1a221f7ee767?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-02",
@@ -302,7 +302,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Moambé represents the opulent, rich heart of Congolese cuisine. We take premium filet mignon and slow-braise it securely inside a concentrated, deeply nutty, and remarkably silky extract of palm nuts. Served beside a portion of heavily seasoned Saka-Saka (cassava leaves).",
         price: 42,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-03",
@@ -311,7 +311,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Cassava leaves form the absolute bedrock of Congolese nutritional heritage. The leaves are mashed thoroughly and stewed slowly over hours with eggplant, leeks, and palm oil to eliminate any bitterness. Served draped over robust, deeply woody smoked guinea fowl pieces.",
         price: 30,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1540507204918-090c8a6c8e31?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1606843046080-45bf7a23c39f?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-04",
@@ -320,7 +320,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A testament to historical coastal trading. Hearty flakes of salted and rehydrated cod (Makayabu) are whipped cleanly into a delicate potato and herb batter, gently flash-fried to a startling golden crunch, and served precisely alongside an aioli spiked with native Pili-Pili chilies.",
         price: 18,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1626200419189-39c89bdf1146?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-05",
@@ -329,7 +329,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A remarkable offering from the Congo River. Huge, meaty steaks of Nile Perch (Capitaine) are dry-smoked over hardwood, imparting a profoundly dense flavor. It is presented resting atop an aggressively seasoned, reduced bed of sweet red onions and ripe tomatoes.",
         price: 36,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-06",
@@ -338,7 +338,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "A rapidly modernizing classic of Kinshasa's vibrant nightlife. Tender chicken thighs are highly seasoned and grilled, perfectly chopped, and heavily folded into a uniquely savory, warm mayonnaise blend spiked rigorously with chili and onions before being flashed under a broiler.",
         price: 24,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1606787366850-de6330128bfc?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-07",
@@ -347,7 +347,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Very similar in ingredient to Cameroonian Eru, the Congolese Fumbwa leans aggressively into the richness of peanuts. The tough, wiry leaves are boiled into complete submission, then flooded with a silky peanut paste and smoked barbel fish.",
         price: 26,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1605522507856-749e7b2f9f83?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-08",
@@ -356,7 +356,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "The cousin of Liboke de Poisson, substituting fish for remarkably tender, fat-marbled cuts of beef. The sealed leaf parcels act effectively as a pressure cooker, marrying the intense aromatics, juices, and native spices completely into the meat.",
         price: 35,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1548943487-a2e4142f5bf3?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-09",
@@ -365,7 +365,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Chikwangue (fermented cassava) requires an arduous, days-long preparation process yielding a very distinct, sour, rubbery bread. It is paired here effectively with an intensely sharp, slightly sweet Pili-Pili chili jelly offering a sophisticated palate teaser.",
         price: 15,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1602030638412-bb8d20c51344?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?q=80&w=800&auto=format&fit=crop"
     },
     {
         id: "con-10",
@@ -374,7 +374,7 @@ export const menuItems: MenuItem[] = [
         longDescription: "Lituma is the fine art of violently mashing boiled plantain until it reaches an entirely smooth, elastic consistency. We serve it molded beautifully alongside deeply rich, slow-braised pork shoulder glazed elegantly in wild forest honey.",
         price: 30,
         country: "Congo",
-        image: "https://images.unsplash.com/photo-1626200419189-39c89bdf1146?q=80&w=800&auto=format&fit=crop"
+        image: "https://images.unsplash.com/photo-1524402112224-b248a37f5b33?q=80&w=800&auto=format&fit=crop"
     },
 
     // JAMAICA

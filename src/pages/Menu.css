@@ -107,6 +107,7 @@
     color: var(--color-text-light);
     /* Since it is a link */
     margin-bottom: var(--spacing-xs);
+    text-transform: capitalize;
 }
 
 .item-desc {
